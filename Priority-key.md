@@ -1,7 +1,3 @@
-P0: Critical
-
-P1: High
-
-P2: Medium
-
-P3: Low
+- P0: High
+- P1: Medium
+- P2: Low
