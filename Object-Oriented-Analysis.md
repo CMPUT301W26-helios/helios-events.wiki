@@ -261,7 +261,7 @@ Handles event poster upload/update and image metadata access for organizer/admin
 
 ---
 
-## UI Classes (UI-Only CRC Cards)
+## UI Classes
 
 ### EntrantEventScreen
 
