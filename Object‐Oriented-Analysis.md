@@ -1,2 +1,2 @@
-# Right click image and "open image in new tab" to view clearly
+# Right click the image and select "open image in new tab" to view it clearly, or view it [here](https://www.figma.com/board/OQkCIJC9w5Vzq1opT3Bcut/CRC-User-Stories-Graph?node-id=0-1&t=kc606gGw2hRcrXwS-1) in Figma
 <img width="4408" height="4024" alt="OOA" src="https://github.com/user-attachments/assets/0b72f7a7-c97f-4913-ada4-9dbc4a44c5ea" />
