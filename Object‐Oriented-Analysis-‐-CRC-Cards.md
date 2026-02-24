@@ -1,8 +1,8 @@
 ## Here is a preview of the full CRC graph + OO planning doc: 
 View it [here](https://www.figma.com/board/OQkCIJC9w5Vzq1opT3Bcut/CRC-User-Stories-Graph?node-id=0-1&t=kc606gGw2hRcrXwS-1) in Figma
 
-<img alt="image" src="https://github.com/user-attachments/assets/d417aab2-25fd-4fa5-96f3-1432e121c599" width="2000" />
-
+### Full Quality Image (Right click and open it in a new tab to examine each part)
+<img width="7081" height="5045" alt="crc full" src="https://github.com/user-attachments/assets/3cc4d4d8-b34a-45ed-8cbb-739d9c797e8d" />
 
 ---
 <img src="https://github.com/user-attachments/assets/7cb46908-7fe3-4976-9d19-19089e5c4fa3" alt="CRC User Stories Graph (ADMIN SERVICES)" width="1500"/>
