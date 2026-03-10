@@ -1,4 +1,4 @@
-**Project Part 3 Sprint**
+# Project Part 3 Sprint
 Last updated: 03/08
 
 | Group Member(s) | Area | Tasks | Dependencies | Deliverable |
