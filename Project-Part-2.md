@@ -323,6 +323,15 @@ View it [here](https://www.figma.com/board/OQkCIJC9w5Vzq1opT3Bcut/CRC-User-Stori
 <img src="https://github.com/user-attachments/assets/0106d12d-60cd-437d-9f39-501f91a062ac" alt="CRC User Stories Graph (UI)" width="1500"/>
 
 ---
-
+# Priority Key
+* ## P0: Critical
+    * MVP blocker (must be completed for the core lottery flow to work)
+* ## P1: High
+    * Important feature, should be in core release if possible
+* ## P2: Medium
+    * Valuable feature, but it can come after the MVP is complete
+* ## P3: Low
+    * Nice-to-have features, final polish, admin extras and convenience
+---
 
 
