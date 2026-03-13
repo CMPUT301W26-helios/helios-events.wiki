@@ -1,1 +1,2 @@
+# Open image in a new tab to view unstretched/full quality
 <img width="1837" height="1564" alt="Class_Diagram_Template_Community_4" src="https://github.com/user-attachments/assets/fa2f3c04-111b-46d6-b195-1efa4081d5c0" />
