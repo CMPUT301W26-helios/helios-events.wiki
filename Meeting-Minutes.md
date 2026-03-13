@@ -1,3 +1,19 @@
+# Week 10
+- whatever is halfway done will be looked at for US
+- make documentation
+  - comments
+  - javadocs
+- testcases
+  - comment what US are fulfilled by them
+- UML
+- make sure backlog is up to date
+- if any UI has changed, update storyboard/mockup
+- make sprint plan for this week
+- make PR’s don’t push to main
+- “wow” bonus options are listed under webdocs for 301
+  - ask TA if we want to do something else
+
+- Organizer: when creating the event, make sure to have a section for filters
 # Week 9
 ### General
 - Best Software Practices
