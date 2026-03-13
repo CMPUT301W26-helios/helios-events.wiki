@@ -43,4 +43,6 @@
 | User Story | US 02.04.02 \- Organizer: Update Existing Event Poster | Allow editing of event poster | Jayden | 3 | Done |
 | User Story | US 03.05.01 \- Admin: Browse Profiles | Implement admin profile viewing of all entrants and organizers | Ben | 3 | Done |
 | Project Management | Creating and generating Javadocs | To write and generate javadocs for the entire app | Salar | 2 | Done |
+| Project Management | Creating test cases for Model+Services | Writing test cases as required for the halfway checkpoint | Jayden+Andrew | 3+ | Done |
+| Project Management | UML Diagram Design (2 Versions) | Creating UML diagrams for the current codebase | Ben+Andrew | 4+ | Done |
 
