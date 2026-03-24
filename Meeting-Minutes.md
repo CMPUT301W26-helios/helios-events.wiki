@@ -1,3 +1,30 @@
+# Week 11
+- organizer view’s entant status should include “enrolled”
+- include all user stories
+- documentation
+  - comments
+  - javadocs
+  - testcases
+  - uml
+- backlog, keep it up to date
+- storyboards
+  - update ui
+- sprint planning
+  - 3 sprint plans for pt 4
+- demo
+  - demo in front of everyone
+  - order of group demos is random
+  - 1 minute setup
+  - 5 minutes presentation
+  - 1 minute qna
+  - 1 minute takedown
+  - you can bank time (ex setup in 30 seconds to present for 5.5m)
+  - prepare video **only as a fallback**
+  - can be on our phone, can be on the emulator on a laptop
+  - demo should be like a storyline/skit
+    - ex “as a user i want to sign up for xyz”
+    - show off core functionality
+
 # Week 10
 - whatever is halfway done will be looked at for US
 - make documentation
