@@ -1,3 +1,11 @@
+# Week 13
+- todo: self-deleting profile should cascade into deleting events
+# Week 12
+- feedback given on pt 3
+- testcases work, add comments for what US are being fulfilled by them
+- make sure backlog is updated correctly
+- sprint planning
+  - estimate the date by when each task should be completed
 # Week 11
 - organizer view’s entant status should include “enrolled”
 - include all user stories
