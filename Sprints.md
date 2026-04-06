@@ -95,5 +95,5 @@
 | User Story | US 03.03.01 – Admin: Remove images (Build admin image deletion tool) | Ben | 3 | Apr 4, 2026 |
 | User Story | US 03.06.01 – Admin: Browse uploaded images (Build image moderation UI) | Ben | 3 | Apr 5, 2026 |
 | User Story | US 03.08.01 – Admin: Review logs of all organizer notifications (Build notification log viewer) | Salar | 3 | Apr 6, 2026 |
-| User Story | US 03.10.01 – Administrator: Remove event comments violating app policy (Implement final comment moderation feature) | Salar | 3 | Apr 7, 2026 |
+| User Story | US 03.10.01 – Administrator: Remove event comments violating app policy (Implement final comment moderation feature) | Salar | 3 | Apr 6, 2026 |
 
