@@ -5,7 +5,7 @@ The following is a UI mockup for the Helios Events app made in Figma. The curren
 
 ## Full Quality UI Mockup Image (Right click and "open image in new tab")
 ↓ Scroll past this image to find UI storyboard ↓
-<img width="7928" alt="Frame 46" src="https://github.com/user-attachments/assets/9a5f0a1f-ad80-4f65-8995-ce25cb75c7c6" />
+<img width="8692" height="6095" alt="image" src="https://github.com/user-attachments/assets/1f139814-25d0-4cb6-b1a6-95f2e66f22f8" />
 
 
 ## Full Quality UI Storyboard Image (Right click and "open image in new tab")
